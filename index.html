@@ -28,15 +28,17 @@
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Alexander Darden Jr. — gold and burgundy AD monogram">
+  <meta property="og:image:alt" content="Alexander Darden Jr., studio portrait, with his gold and burgundy AD monogram">
   <meta property="profile:first_name" content="Alexander">
   <meta property="profile:last_name" content="Darden Jr.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Alexander Darden Jr. | Freelance Marketing, Sales &amp; Advertising">
   <meta name="twitter:description" content="Alexander Darden Jr. (Alex Darden): freelance marketing, sales and advertising, with every plan researched individually and custom-quoted. Philanthropy and community service matter to him.">
   <meta name="twitter:image" content="https://alexander-darden-jr.github.io/assets/og-image.png">
-  <meta name="twitter:image:alt" content="Alexander Darden Jr.’s gold and burgundy AD monogram">
+  <meta name="twitter:image:alt" content="Alexander Darden Jr., studio portrait, with his gold and burgundy AD monogram">
   <link rel="preload" href="assets/fonts/dm-sans.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" as="image" type="image/webp" href="assets/alex-darden-hero-720.webp" imagesrcset="assets/alex-darden-hero-480.webp 480w, assets/alex-darden-hero-720.webp 720w" imagesizes="(max-width: 860px) min(86vw, 360px), 400px" fetchpriority="high">
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="styles.css">
   <!-- sameAs lists only profiles confirmed as Alex's: LinkedIn, Hudl, MaxPreps, DubStat. MileSplit intentionally not featured. -->
   <script type="application/ld+json">
@@ -83,7 +85,7 @@
           "Football",
           "Wrestling"
         ],
-        "image": "https://alexander-darden-jr.github.io/assets/alex-darden-ad-original.jpg",
+        "image": "https://alexander-darden-jr.github.io/assets/alex-darden-studio-800.jpg",
         "email": "mailto:alexcompany.coffee@gmail.com",
         "affiliation": {
           "@type": "HighSchool",
@@ -125,6 +127,7 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-inner">
         <div class="hero-copy">
+          <img class="hero-logo" src="assets/alex-darden-ad-original.jpg" width="640" height="640" alt="Alexander Darden Jr.’s gold and burgundy AD monogram">
           <p class="eyebrow">Freelance marketing, sales &amp; advertising · Sterling, VA</p>
           <h1 id="hero-title">Alexander Darden Jr. <span class="hero-alias">(Alex Darden)</span></h1>
           <p class="hero-lead">I help businesses reach the right buyers, sharpen their offer and turn interest into sales.</p>
@@ -134,9 +137,12 @@
             <a class="button button-secondary" href="#contact">Get a custom quote</a>
           </div>
         </div>
-        <div class="hero-badge">
-          <img src="assets/alex-darden-ad-original.jpg" width="640" height="640" alt="Alexander Darden Jr.’s gold and burgundy AD monogram" fetchpriority="high">
-        </div>
+        <figure class="hero-photo">
+          <picture>
+            <source type="image/webp" srcset="assets/alex-darden-hero-480.webp 480w, assets/alex-darden-hero-720.webp 720w" sizes="(max-width: 860px) min(86vw, 360px), 400px">
+            <img src="assets/alex-darden-hero-720.jpg" srcset="assets/alex-darden-hero-480.jpg 480w, assets/alex-darden-hero-720.jpg 720w" sizes="(max-width: 860px) min(86vw, 360px), 400px" width="720" height="989" alt="Alexander Darden Jr. in a mirror photo, wearing a black sleeveless shirt and headphones, with a yellow smiley face covering his face." fetchpriority="high" decoding="async">
+          </picture>
+        </figure>
       </div>
     </section>
 
@@ -145,6 +151,7 @@
         <div class="section-head">
           <p class="kicker">Services</p>
           <h2 id="services-title">Freelance help across marketing, sales and advertising</h2>
+          <p class="bridge">Here’s what that can look like for your business.</p>
           <p class="section-intro">Each project is scoped around your business and quoted individually. Here are three common starting points.</p>
         </div>
 
@@ -256,6 +263,7 @@
         <div class="section-head">
           <p class="kicker">How I work</p>
           <h2 id="process-title">A clear process, built around your business</h2>
+          <p class="bridge">Here’s how a project moves from the first look to the review.</p>
         </div>
         <ol class="steps">
           <li>
@@ -282,13 +290,21 @@
       </div>
     </section>
 
+    <div class="personal">
     <section id="about" class="section about" aria-labelledby="about-title">
       <div class="wrap about-grid">
-        <div>
+        <div class="about-side">
           <p class="kicker">About</p>
           <h2 id="about-title">Start with the customer</h2>
+          <figure class="about-photo">
+            <picture>
+              <source type="image/webp" srcset="assets/alex-darden-studio-560.webp 560w, assets/alex-darden-studio-800.webp 800w" sizes="(max-width: 860px) 260px, 320px">
+              <img src="assets/alex-darden-studio-800.jpg" srcset="assets/alex-darden-studio-560.jpg 560w, assets/alex-darden-studio-800.jpg 800w" sizes="(max-width: 860px) 260px, 320px" width="800" height="1000" alt="Alexander Darden Jr. standing in a studio, wearing a black sleeveless shirt, grey cargo pants and headphones around his neck." loading="lazy" decoding="async">
+            </picture>
+          </figure>
         </div>
         <div class="about-copy">
+          <p class="bridge">A little more about who you’d be working with.</p>
           <p class="lead">I’m Alexander Darden Jr. (Alex), a student-athlete at Dominion High School in Sterling, Virginia, class of 2029, with a background in direct sales, marketing and brand outreach.</p>
           <p>I work with business owners, companies and teams on freelance marketing, sales and advertising projects. I start by asking why your best customers chose you, what almost stopped them, and why others went elsewhere. Those answers shape how I position your brand, approach potential customers and plan a sales strategy for your business.</p>
           <p class="profile-links"><a href="https://www.linkedin.com/in/alexander-darden-jr-1831a441a/" rel="me noopener noreferrer" target="_blank">LinkedIn profile <span aria-hidden="true">↗</span></a></p>
@@ -335,11 +351,14 @@
       </div>
     </section>
 
+    </div>
+
     <section id="contact" class="section contact" aria-labelledby="contact-title">
       <div class="wrap contact-grid">
         <div>
           <p class="kicker">Contact</p>
           <h2 id="contact-title">Let’s talk about your business</h2>
+          <p class="bridge bridge-light">If that sounds like the right fit, let’s talk.</p>
           <p class="contact-lead">Tell me what you sell, who you want to reach and where the conversation stalls. I’ll tell you where I’d start.</p>
         </div>
         <div class="contact-copy">
@@ -389,6 +408,26 @@
         status.textContent = 'Copy didn’t work here. The address is alexcompany.coffee@gmail.com.';
       });
     });
+  })();
+  </script>
+  <script>
+  (function () {
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce || !('IntersectionObserver' in window)) return;
+    var items = document.querySelectorAll('main .section, .footer');
+    items.forEach(function (el) { el.classList.add('reveal'); });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0, rootMargin: '0px 0px 0px 0px' });
+    items.forEach(function (el) { io.observe(el); });
+    window.setTimeout(function () {
+      items.forEach(function (el) { el.classList.add('is-in'); });
+    }, 2500);
   })();
   </script>
 </body>
