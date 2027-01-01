@@ -105,7 +105,11 @@ dd{margin:0;color:var(--muted);max-width:40rem}
 .steps .step-no{grid-row:1 / span 2}
 
 .about-grid{display:grid;grid-template-columns:minmax(220px,340px) minmax(0,1fr);gap:80px;align-items:center}
-.about-photo{margin:0}
+.about-mark{background:var(--ink);color:var(--ivory);padding:48px 36px 44px;max-width:340px}
+.about-mark img{width:112px;height:112px;border-radius:18px;margin-bottom:28px}
+.about-mark-name{font-family:var(--serif);font-size:34px;line-height:1.05;letter-spacing:-.03em}
+.about-mark-alt{margin-top:12px;font-family:var(--serif);font-style:italic;font-weight:480;color:var(--gold-soft);font-size:20px}
+.about-mark-place{margin-top:18px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
 .about-copy p+p{margin-top:16px}
 .about-copy p{max-width:36rem}
 .about-copy .index{margin-bottom:16px}
