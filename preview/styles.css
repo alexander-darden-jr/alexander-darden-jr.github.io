@@ -367,3 +367,15 @@ h2{font-size:clamp(44px,5vw,72px)}
 .notfound h1{font-family:var(--display);font-size:clamp(48px,7vw,88px);line-height:.95;text-transform:uppercase;margin:14px 0 18px}
 .notfound p{max-width:520px;color:#d8ccba}
 .notfound .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+
+/* ---- v3 corrections (Dec 31, 2026): hero logo card ~18% smaller ---- */
+.hero-visual{width:82%;max-width:345px;justify-self:end}
+.portrait{box-shadow:15px 16px 0 var(--wine);padding:8px}
+.seal{width:86px;height:86px;left:-38px;bottom:54px;border-width:4px;border-radius:20px}
+@media(max-width:850px){.hero-visual{width:min(100% - 30px,320px);margin:0 auto}}
+@media(max-width:560px){
+ .hero-visual{width:74%;max-width:280px;padding:0;margin-left:auto;margin-right:15px}
+ .seal{width:62px;height:62px;left:-10px;bottom:46px;border-width:3px;border-radius:15px}
+ .portrait{box-shadow:9px 10px 0 var(--wine);padding:7px}
+}
+@media(min-width:1201px){.hero-visual{width:100%;max-width:345px;justify-self:end}}
