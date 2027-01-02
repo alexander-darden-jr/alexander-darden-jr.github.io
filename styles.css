@@ -97,6 +97,7 @@ dd{margin:0;color:var(--muted);max-width:40rem}
 
 .process{background:var(--ink);color:var(--ivory)}
 .process .index{color:var(--gold)}
+.process .text-link{color:var(--gold-soft);gap:.35em}
 .steps{list-style:none;max-width:680px;margin-top:12px}
 .steps li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:8px 24px;padding:32px 0;border-top:1px solid var(--line-light)}
 .step-no{font-family:var(--serif);font-size:28px;color:var(--gold);line-height:1.1}
